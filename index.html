@@ -153,6 +153,19 @@
   .support .label { font-weight: 800; font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--blue); margin-bottom: 12px; }
   .support img { height: 64px; width: auto; object-fit: contain; margin-bottom: 8px; }
   .support .caption { font-size: 13px; font-weight: 500; color: var(--ink-soft); line-height: 1.3; }
+  .highlight {
+    margin-top: 16px;
+    background: linear-gradient(135deg, var(--pink) 0%, #b8004d 100%);
+    border-bottom: 4px solid var(--yellow);
+    border-radius: 8px;
+    padding: 16px 18px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #ffffff;
+  }
+  .highlight .hicon { font-size: 32px; line-height: 1; }
+  .highlight .htitle { font-weight: 800; font-size: 17px; line-height: 1.25; }
   .price-card {
     background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 100%);
     border-bottom: 4px solid var(--pink);
@@ -249,8 +262,11 @@
       <span class="chip">Pontos de apoio e hidratação</span>
       <span class="chip">Medalha de participação</span>
       <span class="chip">Seguro atleta</span>
-      <span class="chip">Ponto de apoio com chope e torresmo</span>
       <span class="chip">Chuveiros e vestiários</span>
+    </div>
+    <div class="highlight">
+      <span class="hicon" aria-hidden="true">🍺</span>
+      <span class="htitle">Ponto de apoio com chope e torresmo</span>
     </div>
   </div>
 
